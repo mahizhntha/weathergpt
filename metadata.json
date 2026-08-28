@@ -1,0 +1,6 @@
+{
+  "name": "WeatherGPT",
+  "description": "Conversational AI for Weather Forecasting, Alerts, and Climate Information integrating NWP models (GFS/WRF/ECMWF), CAP disaster early warnings, agrometeorology advisories, interactive Doppler radar, and multilingual voice interaction.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
